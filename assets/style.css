@@ -29,3 +29,15 @@ img { max-width: 100%; height: auto; }
   font-size: 0.75em;
   color: #666;
 }
+
+ol {
+  padding-left: 2em;
+}
+
+ol li {
+  margin-bottom: 1em;
+}
+
+ol li::marker {
+  content: "[" counter(list-item) "] ";
+}
