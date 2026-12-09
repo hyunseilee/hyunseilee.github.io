@@ -3,9 +3,11 @@ layout: default
 title: Hyunsei Lee
 ---
 
-hi
+# Hyunsei Lee
 
-## Publications
+I am a Ph.D. student in the Department of Electrical Engineering and Computer Science at DGIST. I recieved by B.S. in Computer Science from the University of Auckland.
+
+# Publications
 <p class="publication-note">
   First-author full conference publications only.
   For co-authored papers, journal articles, and extended abstracts, see <a href="https://scholar.google.com/citations?user=nzFkxPoAAAAJ&hl=en">Google Scholar</a>.
