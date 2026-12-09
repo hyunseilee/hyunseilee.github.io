@@ -5,7 +5,7 @@ title: Hyunsei Lee
 
 # Hyunsei Lee
 
-I am a Ph.D. student in the Department of Electrical Engineering and Computer Science at DGIST. I recieved by B.S. in Computer Science from the University of Auckland.
+I am a Ph.D. student in the Department of Electrical Engineering and Computer Science at DGIST. I recieved my B.S. in Computer Science from the University of Auckland.
 
 ## Publications
 <p class="publication-note">
